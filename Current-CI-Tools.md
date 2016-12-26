@@ -1,0 +1,4 @@
+* TravisCI
+* Jenkins
+* Bluemix
+* Wercker
