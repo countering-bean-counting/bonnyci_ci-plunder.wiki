@@ -44,13 +44,14 @@ Software development teams are made of people. Teams have different methods for 
 BonnyCI has made some assumptions about existing CI systems available to Github users.
 
 1. They only allow for gating of commits contained in a single pull request. They do not allow the gating of commits from different pull requests either within the same repo or another one.
+
 * How many projects contain multiple, interdependent repos?
 * How do projects currently test interdependencies?
 * How important for projects is having this capability in their CI system?
  * Will this feature significantly decrease the errors in new code?
 
-2. They do not automatically merge gated commits.
-They can be configured to do so but it's not easily available out of the box.
+2. They do not automatically merge gated commits. They can be configured to do so but it's not easily available out of the box.
+
 * How many projects have configured automatic merges?
 * How do they compare to similar projects that do not use automatic merges?
  * See effectiveness measures above
@@ -58,6 +59,7 @@ They can be configured to do so but it's not easily available out of the box.
 * How much time does it typically take for someone to manually merge a commit when a job completed successfully?
 
 3. They provide vanilla environments that must be customized each time a job is run.
+
 * How much customization do projects need in their test environments?
 * How much time is spent in each job on setting up the environment prior to running tests?
 
