@@ -9,7 +9,8 @@ To collect data about CI usage that is not easily inferred from the available da
 Define a template with open-ended questions. Collect responses via email and irc and have the interviewer enter the information into the template. Add new questions as they come up and follow up with respondents to ensure completeness.
 
 Current template: https://goo.gl/forms/mWqEKGG5d8hQZtRW2
-Do not submit this to people to fill out, the interviewer should reach out via other means and then record responses into the forms.
+
+**Do not submit this to people to fill out, the interviewer should reach out via other means and then record responses into the forms.**
 
 ### Develop a multiple choice survey
 
