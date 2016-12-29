@@ -2,7 +2,7 @@
 
 Software development teams use CI in order to reduce errors in new code. CI reduces errors in new code by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
 
-## Variables
+## Confounding Factors
 
 Software development teams are made of people. Teams have different methods for development that may influence the rate of errors in releases beyond the existence of the CI. We should not make the mistake of assuming CI is the only factor influencing these results. Scientific methodology using control group data should be used before making strong conclusions about causation.
 
