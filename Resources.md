@@ -9,9 +9,18 @@
 * See additional articles here - https://testroots.org/publications.html
 * A study that uses a similar data set to the one I'm pulling: http://cope.eecs.oregonstate.edu/papers/OpenSourceCIUsage.pdf
  * huge sample size and not much analysis beyond basic distributions (eg, box plots)
-   * one way this study could be improved would be to break the projects up into groups and do analaysis there. Alternatively develop ratios or use models that better adjust for the likely large variation (again they didn't provide a demographic breakdown just box plots).
- * no demographic breakdowns beyond language used
- * interesting notion about debugging - the claim is the CI doesn't help with debugging. Should the Ci help with debugging? How might it do that? Openstack for instance provides reproduce.sh. What does Travis provide?
+   * One way this study could be improved would be to break the projects up into groups and do more focused analysis there because I suspect there is a huge amount even within the "top 50 popular projects". 
+  * Alternatively develop ratios or use models that better adjust for the likely large variation. Again, we don't know the actual variation in the population because they didn't provide it beyond language.
+ * Conclusions drawn without proof of correlation
+  * Concluding that PR's take less time to merge with CI.
+   * Among the "most popular projects" evaluated, how many of those projects are community based projects and how many are simply private companies doing public work on Github? Are all of the contributors from the same company? In that case, pull requests would already take less time to be merged due to factors beyond the existence of CI.
+   * If you want to measure how quickly PR's get merged as a metric dependent on CI, I would argue for a more balanced metric, like a ratio of pre-CI PR merge time vs post-CI PR merge time, per project.
+   * If some projects do significantly more releases than others, it would skew the CI results. This metric needs to be adjusted for release velocity.
+   * Projects that are less complex might need less review time for PR's. CI would not be the only factor affecting PR merge time in this case.
+   * It wasn't clear when they considered the start time and if they considered reviews or comments in this number. Is it possible the pre-CI PR's took longer to merge because people felt the need to do more reviews and now they do less?
+   * They concluded that PR's merged faster by about 1 hour across all projects. I think this is the wrong statistic because velocity is very project dependent. 
+   * The way projects do their git workflow could skew these numbers. For instance, not all workflows merge PR's to master right away. They could merge PR's to a release branch and then merge the release branch to master. The CI was set up to automatically merge when the completed release branch PR passes. How many projects in the sample follow this pattern? How frequent are their releases? Either an adjustment needs to be made to account for workflow variation or group projects by workflow type and measure PR merge time there.
+ * Interesting notion about debugging - the claim is the CI doesn't help with debugging. Should the CI help with debugging? How might it do that? Openstack for instance provides reproduce.sh. What does Travis provide? How valuable is that to CI users?
 * Exploration of metrics that could be measured for capturing CI value: https://core.ac.uk/download/pdf/43558776.pdf
 * Really well written paper from 2003 talking about the role of CI for two Open Source projects, Mozilla and FreeBSD - http://journal.acs.org.au/index.php/ajis/article/view/145/125
  * totally nails the open source angle of why CI is valuable particularly for open source projects
