@@ -69,14 +69,14 @@ They do not allow the gating of commits from different pull requests either with
 * How many projects contain multiple, interdependent repos?
 * How do projects currently test interdependencies?
 * How important for projects is having this capability in their CI system?
- * Will this feature significantly decrease the errors in new code?
+ * How does this feature correlate to our "value" metrics?
 
 ### No Automatic Merges
 They do not automatically merge gated commits. They can be configured to do so but it's not easily available out of the box.
 
 * How many projects have configured automatic merges?
 * How do they compare to similar projects that do not use automatic merges?
- * See effectiveness measures above
+* How does this feature correlate to our "value" metrics?
 * Do automatic merges decrease errors in released code?
 * How much time does it typically take for someone to manually merge a commit when a job completed successfully?
 
@@ -85,6 +85,7 @@ They provide vanilla environments that must be customized each time a job is run
 
 * How much customization do projects need in their test environments?
 * How much time is spent in each job on setting up the environment prior to running tests?
+* How does this feature correlate to our "value" metrics?
 
 
 
