@@ -13,3 +13,6 @@
  * no demographic breakdowns beyond language used
  * interesting notion about debugging - the claim is the CI doesn't help with debugging. Should the Ci help with debugging? How might it do that? Openstack for instance provides reproduce.sh. What does Travis provide?
 * Exploration of metrics that could be measured for capturing CI value: https://core.ac.uk/download/pdf/43558776.pdf
+* Really well written paper from 2003 talking about the role of CI for two Open Source projects, Mozilla and FreeBSD - http://journal.acs.org.au/index.php/ajis/article/view/145/125
+ * totally nails the open source angle of why CI is valuable particularly for open source projects
+ * the suggestion here is it increases participation
