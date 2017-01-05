@@ -1,6 +1,12 @@
 ## Assumptions
 
-Software development teams use CI in order to reduce errors in new code. CI reduces errors in new code by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
+* Software development teams use CI in order to reduce errors in new code. 
+* CI reduces errors in new code by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
+
+Updates:
+
+* Reducing errors in new code is not the primary reason why CI is valuable to development teams, although it may be the perceived primary reason. 
+* For community-driven open source projects, CI is valuable because it increases participation
 
 ## Confounding Factors
 
@@ -9,13 +15,23 @@ Software development teams are made of people. Teams have different methods for 
 ## Questions
 
 ### How do we measure the effectiveness of a CI system?
-* How many errors were discovered as the result of a new merge to master that was then released?
-* How do we identify releases for the projects? Tags, merges to master, milestones? How can we reliably determine this given the data available on Github?
-* How do we identify errors?
+* We can measure effectiveness by determining the number of errors associated with releases.
+  * Antitheses:
+    * CI doesn't actually decrease the number of errors in releases (there is no correlation between number of errors and CI usage).
+    * We cannot reliably measure errors.
+    * Because error tracking varies too much across projects, measuring errors for a large sample is a project in its own right (and beyond the scope of our research)
+  * How many errors were discovered as the result of a new merge to master that was then released?
+  * How do we identify releases for the projects? Tags, merges to master, milestones? How can we reliably determine this given the data available on Github?
+  * How do we identify errors?
   * How do projects track bugs?
   * How many new issues were created within a certain time span of a new release? How many of these issues explicitly reference the new release? Can we reliably correlate issues with releases?
   * How many releases were done closer together than is indicated by the usual time between releases?
-* What was the frequency of errors in code releases prior to using the CI? This suggests we might want some non-CI using projects with similar statistics as a control group.
+    * frequency of bug-fix releases within some adjusted time frame (eg a week depending on the usual release pattern) of the previous release
+  * What was the frequency of errors in code releases prior to using the CI? This suggests we might want some non-CI using projects with similar statistics as a control group.
+  * Can we measure errors in code with our data? We can use predictive modeling to test this. Given the data we have, can we predict the number of new issues that will be created after a new release?
+    * If we cannot predict this, we don't have the right data. Therefore we cannot use errors as a metric to measure effectiveness.
+    * If we can predict this, we haven't proved that CI is the cause. All this says is that our data very likely can measure this. We would need to decide how far down this rabbit hole we want to go and determine next steps at that point.
+* How do we measure participation?
 
 ### How trustworthy is the CI system?
 * How many false positives does the CI system report?
@@ -38,6 +54,10 @@ Software development teams are made of people. Teams have different methods for 
 * How complex is their CI pipeline?
  * What are the verification stages prior to a release?
  * What combinations of tools are used? Why?
+
+### How does CI affect projects?
+* For established projects that did not use CI previously, what changed when they introduced it?
+* What factors outside of the Github data could account for those changes?
 
 ## BonnyCI Assumptions
 
