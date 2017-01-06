@@ -1,7 +1,7 @@
 ## Assumptions
 
-* Software development teams use CI in order ~~to reduce errors in~~ improve quality of new code. 
-* CI ~~reduces errors in~~ improves quality of new code by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
+* Software development teams use CI in order to ~~reduce released code errors ~~ improve code quality. 
+* CI ~~reduces released code errors~~ improves code quality by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
 
 Updates:
 
