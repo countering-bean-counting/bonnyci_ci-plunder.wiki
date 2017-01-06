@@ -24,3 +24,9 @@
 * Really well written paper from 2003 talking about the role of CI for two Open Source projects, Mozilla and FreeBSD - http://journal.acs.org.au/index.php/ajis/article/view/145/125
  * totally nails the open source angle of why CI is valuable particularly for open source projects
  * the suggestion here is it increases participation
+* Thesis on measuring code quality - http://funnelfiasco.com/research/cotton_thesis_with_form30.pdf
+ * Uses the SQALE tool to measure "technical debt" using a variety of factors
+   * Note that this technical debt metric for us is not a literal value that we care about, but a comparable metric of overall code quality that can be compared across projects.
+ * This is fantastic, although I do have some questions about checking the reliability of the metric
+  * Since the tool lists what metrics it considers in the calculation, I would want to manually review a sample of different projects to make sure the metric made sense
+  * We also would need to check the correlation to see how much different factors influence this metric. So for instance if issue tracking across projects is inconsistent, then how much does issue tracking influence the calculation of the metric
