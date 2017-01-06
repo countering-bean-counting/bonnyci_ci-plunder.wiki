@@ -31,3 +31,4 @@
    * I'd want to see if it's possible to measure via historical snapshots. Github Archive goes back to 2012 and GHTorrent goes back to 2013.
   * Since the tool lists what metrics it considers in the calculation, I would want to manually review a sample of different projects to make sure the metric made sense
   * We also would need to check the correlation to see how much different factors influence this metric. So for instance if issue tracking across projects is inconsistent, then how much does issue tracking influence the calculation of the metric
+* The SQALE Method - http://www.sqale.org/wp-content/uploads/2016/08/SQALE-Method-EN-V1-1.pdf
