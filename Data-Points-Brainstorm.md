@@ -1,12 +1,13 @@
 ## Assumptions
 
-* Software development teams use CI in order to reduce errors in new code. 
-* CI reduces errors in new code by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
+* Software development teams use CI in order ~~to reduce errors in~~ improve quality of new code. 
+* CI ~~reduces errors in~~ improves quality of new code by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
 
 Updates:
 
-* Reducing errors in new code is not the primary reason why CI is valuable to development teams, although it may be the perceived primary reason. 
+* Reducing code errors or improving code quality is not the primary reason why CI is valuable to development teams, although it may be the perceived primary reason. 
 * For community-driven open source projects, CI is valuable because it increases participation
+* Reducing errors is only one small part. Improving code quality is more accurate.
 
 ## Confounding Factors
 
@@ -15,6 +16,12 @@ Software development teams are made of people. Teams have different methods for 
 ## Questions
 
 ### How do we measure the effectiveness of a CI system?
+* We can measure effectiveness by determining how CI use affects code quality using the SQALE method to measure code quality.
+ * Antitheses:
+  * CI doesn't impact code quality
+  * The code quality measurement we generate isn't useful or accurate due to shortcomings in our data.
+ * How does the measure of code quality change over time? Before CI use and after CI use?
+ * How does the measure of code quality compare between projects that use CI and ones that don't?
 * We can measure effectiveness by determining the number of errors associated with releases.
   * Antitheses:
     * CI doesn't actually decrease the number of errors in releases (there is no correlation between number of errors and CI usage).
@@ -58,6 +65,15 @@ Software development teams are made of people. Teams have different methods for 
 ### How does CI affect projects?
 * For established projects that did not use CI previously, what changed when they introduced it?
 * What factors outside of the Github data could account for those changes?
+
+### What types of projects do we want to target?
+* Minimum number of contributors to project
+* Minimum age of project; Minimum number of releases
+* License
+* Use TravisCI or don't use any CI
+* Language?
+* org vs user?
+* Fork status?
 
 ## BonnyCI Assumptions
 
