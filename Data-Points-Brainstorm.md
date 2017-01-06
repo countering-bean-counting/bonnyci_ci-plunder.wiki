@@ -103,5 +103,8 @@ They provide vanilla environments that must be customized each time a job is run
 * How much time is spent in each job on setting up the environment prior to running tests?
 * How does this feature correlate to our "value" metrics?
 
+### Who is our target audience?
+We have not defined our target audience. To identify this audience, we need to determine what projects value CI in the ways BonnyCI provides value. The questions listed under the assumptions stated above attempt to address those data points.
 
+* How does our target audience fit with other CI efforts? Are we potentially targeting the same audience or a different audience? As a result of our research do we have insights on their target audience that would be useful to them?
 
