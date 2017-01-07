@@ -108,4 +108,6 @@ We have not defined our target audience. To identify this audience, we need to d
 
 * How does our target audience fit with other CI efforts? Are we potentially targeting the same audience or a different audience? As a result of our research do we have insights on their target audience that would be useful to them?
 * What projects currently use bors/homu? Why do they use it?
+ * http://homu.io/
+ * https://github.com/graydon/bors
 
