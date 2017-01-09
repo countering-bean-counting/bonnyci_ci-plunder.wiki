@@ -17,16 +17,14 @@ Software development teams are made of people. Teams have different methods for 
 
 ### How do we measure the effectiveness of a CI system?
 * We can measure effectiveness by determining how CI use affects code quality using the SQALE method to measure code quality.
- * Antitheses:
-  * CI doesn't impact code quality
-  * The code quality measurement we generate isn't useful or accurate due to shortcomings in our data.
+ * Null Hypothesis: CI doesn't impact code quality
+ * Hypothesis 2: The code quality measurement we generate isn't useful or accurate due to shortcomings in our data.
  * How does the measure of code quality change over time? Before CI use and after CI use?
  * How does the measure of code quality compare between projects that use CI and ones that don't?
 * We can measure effectiveness by determining the number of errors associated with releases.
-  * Antitheses:
-    * CI doesn't actually decrease the number of errors in releases (there is no correlation between number of errors and CI usage).
-    * We cannot reliably measure errors.
-    * Because error tracking varies too much across projects, measuring errors for a large sample is a project in its own right (and beyond the scope of our research)
+  * Null Hypothesis: CI doesn't actually decrease the number of errors in releases (there is no correlation between number of errors and CI usage).
+  * Hypothesis 2: We cannot reliably measure errors.
+  * Hypothesis 3: Because error tracking varies too much across projects, measuring errors for a large sample is a project in its own right (and beyond the scope of our research)
   * How many errors were discovered as the result of a new merge to master that was then released?
   * How do we identify releases for the projects? Tags, merges to master, milestones? How can we reliably determine this given the data available on Github?
   * How do we identify errors?
@@ -111,3 +109,5 @@ We have not defined our target audience. To identify this audience, we need to d
  * http://homu.io/
  * https://github.com/graydon/bors
 
+### Non-Openstack Projects using Openstack Infra tools
+Are there any non-Openstack projects that currently use Zuul or other Infra tools? To predict the value of BonnyCI, we should evaluate non-Openstack projects that have set up a pipeline with the same tools used by Openstack Infra.
