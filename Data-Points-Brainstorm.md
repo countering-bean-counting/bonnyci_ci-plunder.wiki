@@ -96,6 +96,9 @@ They do not automatically merge gated commits. They can be configured to do so b
 * How does this feature correlate to our "value" metrics?
 * Do automatic merges decrease errors in released code?
 * How much time does it typically take for someone to manually merge a commit when a job completed successfully?
+* How do projects organize access rights for merges? Do they use teams? 
+ * Zuul filters reviews through membership to certain team (eg core), how much extra effort would it require for teams to follow this workflow?
+ * Can you block merges for everyone except the CI? Does anyone do this?
 
 ### No Custom Environments
 They provide vanilla environments that must be customized each time a job is run.
