@@ -65,8 +65,6 @@ Software development teams are made of people. Teams have different methods for 
 * For established projects that did not use CI previously, what changed when they introduced it?
 * What factors outside of the Github data could account for those changes?
 
-## How does the time
-
 ### What types of projects do we want to target?
 * Minimum number of contributors to project
 * Minimum age of project; Minimum number of releases
