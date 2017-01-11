@@ -1,13 +1,14 @@
 ## Assumptions
 
-* Software development teams use CI in order to ~~reduce released code errors~~ improve code quality. 
-* CI ~~reduces released code errors~~ improves code quality by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
+* Software development teams use CI in order to ~~reduce released code errors~~ improve code quality by guaranteeing consistency in how new code is verified and by covering a broader scope of scenarios in less time than manual testing.
+* Software development teams use CI in order (TBD: build trust? ensure platform/production stability?) by releasing new code quickly.
+* Software development teams use CI in order to increase community participation by (TBD: ??).
 
 Updates:
 
-* Reducing code errors or improving code quality is not the primary reason why CI is valuable to development teams, although it may be the perceived primary reason. 
-* For community-driven open source projects, CI is valuable because it increases participation
 * Reducing errors is only one small part. Improving code quality is more accurate.
+* Reducing code errors or improving code quality may not the primary reason why CI is valuable to development teams, although it may be the perceived primary reason. 
+* For community-driven open source projects, CI is valuable because it increases participation
 
 ## Confounding Factors
 
@@ -63,6 +64,8 @@ Software development teams are made of people. Teams have different methods for 
 ### How does CI affect projects?
 * For established projects that did not use CI previously, what changed when they introduced it?
 * What factors outside of the Github data could account for those changes?
+
+## How does the time
 
 ### What types of projects do we want to target?
 * Minimum number of contributors to project
