@@ -23,4 +23,3 @@ For an introduction to the R libraries and programming tools, see the Statistics
 * Data Wrangling cheat sheet - http://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf
 * GGPlot2 cheat sheet - http://www.rstudio.com/wp-content/uploads/2015/12/ggplot2-cheatsheet-2.0.pdf
 
-If you're looking for a relevant data set to apply the concepts to, check out the Shuffleboard project. This contains a regularly updated dataset of all the activity happening on the BonnyCI project. If you're reading this, you're probably part of the BonnyCI project, so this is data that you can particularly relate to.
