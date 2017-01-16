@@ -115,3 +115,6 @@ We have not defined our target audience. To identify this audience, we need to d
 
 ### Non-Openstack Projects using Openstack Infra tools
 Are there any non-Openstack projects that currently use Zuul or other Infra tools? To predict the value of BonnyCI, we should evaluate non-Openstack projects that have set up a pipeline with the same tools used by Openstack Infra.
+
+* wikimedia
+* opnfv (might use some parts?)
