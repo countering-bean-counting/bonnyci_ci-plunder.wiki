@@ -35,3 +35,8 @@
 * Two very incomplete statements that make a lot of bold statements about CI but only used self-selected web survey respondents to prove their conclusions. Still some interesting ideas so worth reading.
  * https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2681906
  * https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2681909
+* Initial and Eventual Software Quality Relating to Continuous Integration in GitHub
+ * https://arxiv.org/abs/1606.00521
+* Continuous integration in a social-coding world: Empirical evidence from GitHub
+ * https://arxiv.org/abs/1512.01862
+* 
