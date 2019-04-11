@@ -24,10 +24,10 @@
   * Interesting notion about debugging - the claim is the CI doesn't help with debugging. Should the CI help with debugging? How might it do that? Openstack for instance provides reproduce.sh. What does Travis provide? How valuable is that to CI users?
 * Exploration of metrics that could be measured for capturing CI value: https://core.ac.uk/download/pdf/43558776.pdf
 * Really well written paper from 2003 talking about the role of CI for two Open Source projects, Mozilla and FreeBSD - http://journal.acs.org.au/index.php/ajis/article/view/145/125
- * totally nails the open source angle of why CI is valuable particularly for open source projects
- * the suggestion here is it increases participation
+  * totally nails the open source angle of why CI is valuable particularly for open source projects
+  * the suggestion here is it increases participation
 * Thesis on measuring code quality - http://funnelfiasco.com/research/cotton_thesis_with_form30.pdf
- * Uses the SQALE tool to measure "technical debt" using a variety of factors
+  * Uses the SQALE tool to measure "technical debt" using a variety of factors
    * Note that this technical debt metric for us is not a literal value that we care about, but a comparable metric of overall code quality that can be compared across projects
    * I'm not sure what resources running this tool requires, it may be difficult to do for a large number of projects without sufficient computing resources
    * I'd want to see if it's possible to measure via historical snapshots. Github Archive goes back to 2012 and GHTorrent goes back to 2013.
